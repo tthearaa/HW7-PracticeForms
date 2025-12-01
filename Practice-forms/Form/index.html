@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create Account</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="form-container">
+      <div class="form-header">Create Account</div>
+      <div class="form-body">
+        <div class="form-row">
+          <div class="form-group required">
+            <label>First name</label>
+            <input type="text" placeholder="enter your first name" />
+          </div>
+          <div class="form-group">
+            <label>Last name</label>
+            <input type="text" placeholder="enter your last name" />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group required">
+            <label>Email</label>
+            <input type="email" placeholder="enter your email" />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group required">
+            <label>Password</label>
+            <input type="password" placeholder="enter your password" />
+          </div>
+          <div class="form-group required">
+            <label>Confirm Password</label>
+            <input type="password" placeholder="enter your password again" />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>Gender:</label>
+            <div class="radio-group">
+              <div class="radio-option">
+                <input type="radio" id="male" name="gender" value="male" />
+                <label for="male">Male</label>
+              </div>
+              <div class="radio-option">
+                <input type="radio" id="female" name="gender" value="female" />
+                <label for="female">Female</label>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Hobbies</label>
+            <div class="checkbox-group">
+              <div class="checkbox-option">
+                <input
+                  type="checkbox"
+                  id="music"
+                  name="hobbies"
+                  value="music"
+                />
+                <label for="music">Music</label>
+              </div>
+              <div class="checkbox-option">
+                <input
+                  type="checkbox"
+                  id="sports"
+                  name="hobbies"
+                  value="sports"
+                />
+                <label for="sports">Sports</label>
+              </div>
+              <div class="checkbox-option">
+                <input
+                  type="checkbox"
+                  id="travel"
+                  name="hobbies"
+                  value="travel"
+                />
+                <label for="travel">Travel</label>
+              </div>
+              <div class="checkbox-option">
+                <input
+                  type="checkbox"
+                  id="movies"
+                  name="hobbies"
+                  value="movies"
+                />
+                <label for="movies">Movies</label>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>Source of Income</label>
+            <select>
+              <option value="" disabled selected>Employed</option>
+              <option value="self-employed">Self-Employed</option>
+              <option value="student">Student</option>
+              <option value="retired">Retired</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Income</label>
+            <div class="slider-container">
+              <input
+                type="range"
+                class="slider"
+                min="0"
+                max="100000"
+                value="20000"
+                step="1000"
+              />
+              <span class="slider-value">20K</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>Upload Profile Picture</label>
+            <div class="file-upload">
+              <label class="file-upload-button" for="profilePicture"
+                >Choose File</label
+              >
+              <input type="file" id="profilePicture" accept="image/*" />
+              <span class="file-name">No file chosen</span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Age</label>
+            <input type="number" value="18" min="0" max="120" />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>Bio</label>
+            <textarea
+              class="bio-textarea"></textarea>
+          </div>
+        </div>
+      </div>
+      <div class="form-footer">
+        <button class="create-button">Create</button>
+      </div>
+    </div>
+  </body>
+</html>
